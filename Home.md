@@ -1,4 +1,4 @@
-### Things to do:
+### Things to do for `add-smtp-target` branch
 
 * Add code using the [smtp client node module](https://www.npmjs.com/package/node-smtp-client) to forward received post to the localhost smtp server
   * add sendgrid url alias to point to `sendgrid-mock`
